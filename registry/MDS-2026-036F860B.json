@@ -1,0 +1,18 @@
+{
+  "platform": "MercaDream Studio",
+  "seq": 1,
+  "certNo": "MDS-2026-036F860B",
+  "title": "حبيبي نبغيك ونموت عليك",
+  "issuedAt": "2026-11-28T00:52:10.496Z",
+  "titleLockedAt": "2026-11-28T00:47:04.314Z",
+  "lyricsLockedAt": "2026-11-28T00:47:45.136Z",
+  "producedAt": "2026-11-28T00:48:23.498Z",
+  "humanPct": 0,
+  "durationSec": 195,
+  "audioSha256": "df21f26e8534a90604f5fc4aab7f7978a507cfbc6bafdff06486a64e79314efa",
+  "lyricsSha256": "2fb65ef65cc6ad75127d9ec1341f702b4b0a8a46cea5cd0372d722b9ac68264b",
+  "holderNameSha256": "9c4d654b35bd61ac17aeef4b01e12cf14f2b529aa9dd5dae2f1ed99ff37d6e6f",
+  "prevEntrySha256": "GENESIS",
+  "verify": "https://www.mercadream.com/verify.html?id=MDS-2026-036F860B",
+  "entrySha256": "2a2a7b782c02a144daebe4f0fa0c13d87a994dbc2fcb999d7f4a8ed1366b4f80"
+}
