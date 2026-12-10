@@ -1,0 +1,18 @@
+{
+  "platform": "MercaDream Studio",
+  "seq": 3,
+  "certNo": "MDS-2026-D4D32066",
+  "title": "Sunrise Café",
+  "issuedAt": "2026-12-10T22:44:11.768Z",
+  "titleLockedAt": "2026-12-10T22:42:36.349Z",
+  "lyricsLockedAt": "2026-12-10T22:42:40.209Z",
+  "producedAt": "2026-12-10T22:42:52.865Z",
+  "humanPct": 0,
+  "durationSec": 35,
+  "audioSha256": "307e32a8b89006a06074b323afcf490dae6d6e616d5767f9c6703e392e890f80",
+  "lyricsSha256": "5600716b2e58e8699f3ffc7f5d7fca011416c48181a12be22833e58626226d4a",
+  "holderNameSha256": "4b629cc29fdebcb292f76e62bc040c646a403d24de2aeec98d3fda84d1273137",
+  "prevEntrySha256": "12e9fb6997179088fa141c276424cefcb13944f94c7b2e34049483425851d4f5",
+  "verify": "https://www.mercadream.com/verify.html?id=MDS-2026-D4D32066",
+  "entrySha256": "0dc60467ca2d0eb7af285255d43482225e84f7b07a455801422de736125c5c2f"
+}
