@@ -1,0 +1,14 @@
+{
+  "platform": "MercaDream Studio",
+  "type": "instrumental",
+  "certNo": "MDS-2026-D4D32066",
+  "linkedTo": "registry/MDS-2026-D4D32066.json",
+  "parentEntrySha256": "0dc60467ca2d0eb7af285255d43482225e84f7b07a455801422de736125c5c2f",
+  "audioSha256": "b8658c1c23b82673c48213ffeae8b6528a8bd5b600d0952ab42398ba5559b6c3",
+  "durationSec": 35,
+  "format": "mp3",
+  "songAudioSha256": "307e32a8b89006a06074b323afcf490dae6d6e616d5767f9c6703e392e890f80",
+  "createdAt": "2026-12-10T23:18:31.028Z",
+  "verify": "https://www.mercadream.com/verify.html?id=MDS-2026-D4D32066",
+  "entrySha256": "563a8645ca394de2cab723238ef7178bf070b1b367f0856474d69d05bbd13927"
+}
