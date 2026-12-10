@@ -1,0 +1,18 @@
+{
+  "platform": "MercaDream Studio",
+  "seq": 2,
+  "certNo": "MDS-2026-895B5501",
+  "title": "Happy Birthday, Emma",
+  "issuedAt": "2026-12-10T22:01:58.924Z",
+  "titleLockedAt": "2026-12-10T21:55:52.317Z",
+  "lyricsLockedAt": "2026-12-10T21:56:04.823Z",
+  "producedAt": "2026-12-10T21:58:50.209Z",
+  "humanPct": 100,
+  "durationSec": 167,
+  "audioSha256": "2b2cd5304fa7ea179169826eed4d714623b7a4f05f16d866627996c8f17f576e",
+  "lyricsSha256": "43a6bf90e807a1bb02cb950a601df30b03d69f7a46e19c91220fb4e35059080a",
+  "holderNameSha256": "ff02a00dfbf80f21fb75bbdaf659fed06c4b67cad9a339143e8da6cc826b322b",
+  "prevEntrySha256": "2a2a7b782c02a144daebe4f0fa0c13d87a994dbc2fcb999d7f4a8ed1366b4f80",
+  "verify": "https://www.mercadream.com/verify.html?id=MDS-2026-895B5501",
+  "entrySha256": "12e9fb6997179088fa141c276424cefcb13944f94c7b2e34049483425851d4f5"
+}
